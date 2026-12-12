@@ -69,6 +69,18 @@ class Ventana(QDialog, Ui_Dialog):
             mixer.music.load(ruta)
             mixer.music.play()
             self.lblCancion.setText(os.path.basename(ruta))
+    def detener(self):
+        mixer.music.stop()
+        self.lblCancion.setText("La cancion esta detenida")
+
+    def siguiente(self):
+        if len(self.lista_actual) > 0:
+            self.indice_actual += 1
+
+        if self.indice_actual >= len(self.lista_actual):
+            self.indice_actual = 0
+            self.listBiblioteca.setCurrentRow(self.indice_actual)
+            self.reproducir()
 
     def cambiar_volumen(self, valor):
         mixer.music.set_volume(valor / 100.0)
