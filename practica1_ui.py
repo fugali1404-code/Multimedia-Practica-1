@@ -41,7 +41,7 @@ class Ui_Dialog(object):
         self.imagenPedro = QLabel(Dialog)
         self.imagenPedro.setObjectName(u"imagenPedro")
         self.imagenPedro.setGeometry(QRect(640, 130, 281, 261))
-        self.imagenPedro.setStyleSheet(u" \n"
+        self.imagenPedro.setStyleSheet(u"background-image: url(\"C:/Users/User/Downloads/pedropedro.png\");\n"
 "background-position: center;\n"
 "background-repeat: no-repeat;\n"
 "border-radius: 110px;\n"
