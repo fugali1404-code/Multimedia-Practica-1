@@ -72,8 +72,13 @@ font-weight: bold;</string>
       <height>35</height>
      </rect>
     </property>
+    <property name="font">
+     <font>
+      <pointsize>20</pointsize>
+     </font>
+    </property>
     <property name="text">
-     <string>Anterior</string>
+     <string>◂◂</string>
     </property>
    </widget>
    <widget class="QPushButton" name="btnReproducir">
@@ -85,8 +90,13 @@ font-weight: bold;</string>
       <height>35</height>
      </rect>
     </property>
+    <property name="font">
+     <font>
+      <pointsize>20</pointsize>
+     </font>
+    </property>
     <property name="text">
-     <string>Reproducir</string>
+     <string>▶</string>
     </property>
    </widget>
    <widget class="QPushButton" name="btnPausar">
@@ -99,7 +109,7 @@ font-weight: bold;</string>
      </rect>
     </property>
     <property name="text">
-     <string>Pausar</string>
+     <string>▌▌</string>
     </property>
    </widget>
    <widget class="QPushButton" name="btnDetener">
@@ -111,8 +121,13 @@ font-weight: bold;</string>
       <height>35</height>
      </rect>
     </property>
+    <property name="font">
+     <font>
+      <pointsize>35</pointsize>
+     </font>
+    </property>
     <property name="text">
-     <string>Detener</string>
+     <string>▪</string>
     </property>
    </widget>
    <widget class="QPushButton" name="btnSiguiente">
@@ -124,8 +139,13 @@ font-weight: bold;</string>
       <height>35</height>
      </rect>
     </property>
+    <property name="font">
+     <font>
+      <pointsize>20</pointsize>
+     </font>
+    </property>
     <property name="text">
-     <string>Siguiente</string>
+     <string>▸▸</string>
     </property>
    </widget>
    <widget class="QLabel" name="labelVol">

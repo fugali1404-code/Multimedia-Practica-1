@@ -3,7 +3,7 @@
 ################################################################################
 ## Form generated from reading UI file 'practica2.ui'
 ##
-## Created by: Qt User Interface Compiler version 6.12.0
+## Created by: Qt User Interface Compiler version 6.12.1
 ##
 ## WARNING! All changes made in this file will be lost when recompiling UI file!
 ################################################################################
@@ -42,18 +42,26 @@ class Ui_Dialog(object):
         self.btnAnterior = QPushButton(self.grupoControles)
         self.btnAnterior.setObjectName(u"btnAnterior")
         self.btnAnterior.setGeometry(QRect(15, 60, 85, 35))
+        font = QFont()
+        font.setPointSize(20)
+        self.btnAnterior.setFont(font)
         self.btnReproducir = QPushButton(self.grupoControles)
         self.btnReproducir.setObjectName(u"btnReproducir")
         self.btnReproducir.setGeometry(QRect(110, 60, 95, 35))
+        self.btnReproducir.setFont(font)
         self.btnPausar = QPushButton(self.grupoControles)
         self.btnPausar.setObjectName(u"btnPausar")
         self.btnPausar.setGeometry(QRect(215, 60, 85, 35))
         self.btnDetener = QPushButton(self.grupoControles)
         self.btnDetener.setObjectName(u"btnDetener")
         self.btnDetener.setGeometry(QRect(310, 60, 85, 35))
+        font1 = QFont()
+        font1.setPointSize(35)
+        self.btnDetener.setFont(font1)
         self.btnSiguiente = QPushButton(self.grupoControles)
         self.btnSiguiente.setObjectName(u"btnSiguiente")
         self.btnSiguiente.setGeometry(QRect(405, 60, 90, 35))
+        self.btnSiguiente.setFont(font)
         self.labelVol = QLabel(self.grupoControles)
         self.labelVol.setObjectName(u"labelVol")
         self.labelVol.setGeometry(QRect(20, 115, 65, 20))
@@ -102,11 +110,11 @@ class Ui_Dialog(object):
         self.lblTitulo.setText(QCoreApplication.translate("Dialog", u"Multimedia - Pr\u00e1ctica 2", None))
         self.grupoControles.setTitle(QCoreApplication.translate("Dialog", u"Controles", None))
         self.lblCancion.setText(QCoreApplication.translate("Dialog", u"Sin canci\u00f3n", None))
-        self.btnAnterior.setText(QCoreApplication.translate("Dialog", u"Anterior", None))
-        self.btnReproducir.setText(QCoreApplication.translate("Dialog", u"Reproducir", None))
-        self.btnPausar.setText(QCoreApplication.translate("Dialog", u"Pausar", None))
-        self.btnDetener.setText(QCoreApplication.translate("Dialog", u"Detener", None))
-        self.btnSiguiente.setText(QCoreApplication.translate("Dialog", u"Siguiente", None))
+        self.btnAnterior.setText(QCoreApplication.translate("Dialog", u"\u25c2\u25c2", None))
+        self.btnReproducir.setText(QCoreApplication.translate("Dialog", u"\u25b6", None))
+        self.btnPausar.setText(QCoreApplication.translate("Dialog", u"\u258c\u258c", None))
+        self.btnDetener.setText(QCoreApplication.translate("Dialog", u"\u25aa", None))
+        self.btnSiguiente.setText(QCoreApplication.translate("Dialog", u"\u25b8\u25b8", None))
         self.labelVol.setText(QCoreApplication.translate("Dialog", u"Volumen:", None))
         self.valorVolumen.setText(QCoreApplication.translate("Dialog", u"70%", None))
         self.grupoBiblioteca.setTitle(QCoreApplication.translate("Dialog", u"Biblioteca", None))
